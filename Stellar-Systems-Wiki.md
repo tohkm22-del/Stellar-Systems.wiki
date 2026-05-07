@@ -32,6 +32,6 @@ Are edited versions of AVP textures.
 StellarSystems/_StellarSystemsCore\EVE\Textures\AuroraGlobal.png  
 Have been given to me by @Plantman.
 
-**License**  
+**License:**  
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License  
 (CC BY-NC-ND 4.0)  
