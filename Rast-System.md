@@ -16,8 +16,9 @@ livable areas of Gevlo are near the equator, where the temperatures are high eno
 
 **Kunrau**  
 <img width="700" height="394" alt="Kunrau" src="https://github.com/user-attachments/assets/b6b15c11-694e-42da-9918-0576a1d1301b" />  
-Kunrau is a small icy planet 
-
+Kunrau is a small icy planet reminiscent of a clouded Duna. The clouds of Kunrau are made of  
+nitrogen and water, with the cloud tops containing large chunks of  ice. Kunraus large auroras  
+are produced by quite a strong magnetic field, around 1.2x stronger than Kerbins. 
 
 
 **WIP**   
