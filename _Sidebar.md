@@ -1,3 +1,3 @@
 ## Stellar Systems Wiki  
-**Systems**  
+### Systems  
 [Kerbol Outer System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kerbol-Outer-System)
