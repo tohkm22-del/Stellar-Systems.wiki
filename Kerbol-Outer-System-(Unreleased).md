@@ -16,13 +16,23 @@ icy moons to conquer, such as the metal-rich Kelia and the nitrogen ice-rich Kep
 <sup> Taalex Moons </sup>  
 **Kepaz**  
 <img width="700" height="394" alt="Kepaz" src="https://github.com/user-attachments/assets/a24c91e0-ec5b-4baf-8851-b15710dcf410" />  
+Kepaz is composed of nitrogen ice and could serve as a suitable outpost. A notable feature is a  
+dark crater called Artem, with a higher concentration of iron and other minerals.
 
 **Kelia**  
-<img width="700" height="394" alt="Kelia" src="https://github.com/user-attachments/assets/3bc8d4c8-d15a-4983-b720-5fa2f4106cfa" />
+<img width="700" height="394" alt="Kelia" src="https://github.com/user-attachments/assets/3bc8d4c8-d15a-4983-b720-5fa2f4106cfa" />  
+Kelia is made of water ice, and the darker areas are made of more iron. There are many craters, with  
+ icy marks jutting out, likely revealing new, fresh ice.
 
 <sup> Nethoon Moons </sup>  
 **Eybon**  
-<img width="700" height="394" alt="Eybon" src="https://github.com/user-attachments/assets/74f054be-7570-401d-8b12-8d17a319c68d" />
+<img width="700" height="394" alt="Eybon" src="https://github.com/user-attachments/assets/74f054be-7570-401d-8b12-8d17a319c68d" />  
+
+**Spyn**  
+<img width="700" height="394" alt="Spyn" src="https://github.com/user-attachments/assets/22b0ed37-903d-4b7d-9e34-b293982eadac" />
+
+**Loost**  
+<img width="700" height="394" alt="Loost" src="https://github.com/user-attachments/assets/396f58fa-6b9c-4480-aa19-17564abc6742" />  
 
 
 **WIP**   
