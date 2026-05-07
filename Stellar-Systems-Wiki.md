@@ -1,4 +1,3 @@
-# Stellar Systems Wiki
 This wiki includes general info on systems, star and planets.
 
 ## Installation
