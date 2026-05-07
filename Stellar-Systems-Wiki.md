@@ -35,5 +35,3 @@ Have been given to me by @Plantman.
 **License**  
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License  
 (CC BY-NC-ND 4.0)  
-
-$ git clone https://github.com/tohkm22-del/tellar-Systems.wiki.git
