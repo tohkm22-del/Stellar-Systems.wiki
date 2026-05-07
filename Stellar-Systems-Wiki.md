@@ -1,4 +1,6 @@
-This wiki includes general info on systems, star and planets.
+This wiki includes general info on systems, star and planets.  
+<img width="800" height="447" alt="image" src="https://github.com/user-attachments/assets/d3cbb95e-8f58-40d4-bcec-a8b439e1815e" />
+
 
 ## Installation
 For installation refer to the [StellarSystems](https://github.com/tohkm22-del/Stellar-Systems) page
