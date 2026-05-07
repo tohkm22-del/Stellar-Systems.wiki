@@ -21,8 +21,8 @@ dark crater called Artem, with a higher concentration of iron and other minerals
 
 **Kelia**  
 <img width="700" height="394" alt="Kelia" src="https://github.com/user-attachments/assets/3bc8d4c8-d15a-4983-b720-5fa2f4106cfa" />  
-Kelia is made of water ice, and the darker areas are made of more iron. There are many craters, with  
- icy marks jutting out, likely revealing new, fresh ice.
+Kelia is composed of water ice, and the darker areas are richer in iron. There are many craters, with  
+icy marks jutting out, likely revealing new, fresh ice.
 
 <sup> Nethoon Moons </sup>  
 **Eybon**  
