@@ -55,7 +55,12 @@ Kerbos is a elongated ice asteroid, within the rings of Ruub.
 
 **Ulos**   
 <img width="700" height="394" alt="Ulos" src="https://github.com/user-attachments/assets/6c37bcd3-3ef5-4dce-b392-07f0258700d8" />  
-Ulos is a light, 
+Ulos is a light, airy, icy snow moon. Ulos is not dense; even with its larger than Mun size, it has a  
+lower gravity than Mun. Ulos is covered in a thick layer of snow and crystals, with the occasional  
+ice block. The interior of Ulos is getting stretched and squeezed, leading to cracks and geysers.  
+
+**Arieon**  
+<img width="700" height="394" alt="Arieon" src="https://github.com/user-attachments/assets/ab72f027-c579-44c9-b293-0fc0baaeaeeb" />  
 
 **WIP**   
 <sup>Still writing </sup>  
