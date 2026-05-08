@@ -28,12 +28,18 @@ Alkol is a small hydrocarbon planet. Alkol's thick atmosphere is made of methane
 with trace levels of hydrogen. Alkol's oceans are a funny one, they're made of, um... Alcohol! Lots  
 of bogan Kerbals want to go here, to drink all the KB they want.  
 
-**Ruub**   
+
 <img width="700" height="394" alt="Ruub" src="https://github.com/user-attachments/assets/614fe8bb-733a-4046-997a-11b28d591760" />  
 Ruub is the magnificent pink planet of Rast. Ruub is gigantic, almost twice the size of Jool! Due  
 to its high mass and radius, it has a large ring system along with 3 large moons. Many Kerbals think  
 of Ruub as a giant ruby or strawberry.
 
+### Moons  
+
+<sup> Gevlo's Moon </sup>  
+<img width="700" height="394" alt="Kepaz" src="https://github.com/user-attachments/assets/a24c91e0-ec5b-4baf-8851-b15710dcf410" />  
+Kepaz is composed of nitrogen ice and could serve as a suitable outpost. A notable feature is a  
+dark crater called Artem, with a higher concentration of iron and other minerals.
 
 **WIP**   
 <sup>Still writing </sup>  
