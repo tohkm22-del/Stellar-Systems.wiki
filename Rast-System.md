@@ -30,16 +30,32 @@ of bogan Kerbals want to go here, to drink all the KB they want.
 
 
 <img width="700" height="394" alt="Ruub" src="https://github.com/user-attachments/assets/614fe8bb-733a-4046-997a-11b28d591760" />  
+
 Ruub is the magnificent pink planet of Rast. Ruub is gigantic, almost twice the size of Jool! Due  
 to its high mass and radius, it has a large ring system along with 3 large moons. Many Kerbals think  
-of Ruub as a giant ruby or strawberry.
+of Ruub as a giant ruby or strawberry.  
 
 ### Moons  
 
 <sup> Gevlo's Moon </sup>  
-<img width="700" height="394" alt="Kepaz" src="https://github.com/user-attachments/assets/a24c91e0-ec5b-4baf-8851-b15710dcf410" />  
-Kepaz is composed of nitrogen ice and could serve as a suitable outpost. A notable feature is a  
-dark crater called Artem, with a higher concentration of iron and other minerals.
+**Peros**   
+*No image provided  
+Peros is a carbon and iron-rich asteroid.  
+
+<sup> Kunrau's Moon </sup>  
+**Yura**   
+<img width="700" height="394" alt="Yura" src="https://github.com/user-attachments/assets/9d8df24e-2e37-42dd-8a74-6f5a0fa67ceb" />  
+Yura is a tiny, rocky one eyed moon. Yura's surface is made of iron and rock, with no ice. The largest  
+crater, you could say eye, is called "Joc Crater".  
+
+<sup> Ruub Moons </sup>  
+**Kerbos**   
+*No image provided  
+Kerbos is a elongated ice asteroid, within the rings of Ruub.  
+
+**Ulos**   
+<img width="700" height="394" alt="Ulos" src="https://github.com/user-attachments/assets/6c37bcd3-3ef5-4dce-b392-07f0258700d8" />  
+Ulos is a light, 
 
 **WIP**   
 <sup>Still writing </sup>  
