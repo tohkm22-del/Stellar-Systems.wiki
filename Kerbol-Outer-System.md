@@ -10,6 +10,11 @@ icy moons to conquer, such as the metal-rich Kelia and the nitrogen ice-rich Kep
 
 **Nethoon**  
 <img width="700" height="394" alt="Nethoon" src="https://github.com/user-attachments/assets/d59c4bed-de8a-44c0-97b8-fffb6bbbc619" />  
+<sup> *Written by Acidic Pancakes </sup>  
+Nethoon the last body in the Kerbol system Nethoon is an extremely eccentric orbiting ice giant  
+with 3 moons
+the last step for Kerbalkind to conquer before the void of interstellar space. Although  
+it is named after the creator of the kraken from Kerbal mythology. Surely it isn't actually it right?
 
 ### Moons  
 
@@ -27,12 +32,23 @@ icy marks jutting out, likely revealing new, fresh ice.
 <sup> Nethoon Moons </sup>  
 **Eybon**  
 <img width="700" height="394" alt="Eybon" src="https://github.com/user-attachments/assets/74f054be-7570-401d-8b12-8d17a319c68d" />  
+<sup> *Written by Acidic Pancakes </sup>  
+The first moon of Nethoon Eybon is a liquid hydrocarbon moon with a permanent storm over its  
+largest sea. this gives it the appearance of an eye.
+one watching the the system.
 
 **Spyn**  
-<img width="700" height="394" alt="Spyn" src="https://github.com/user-attachments/assets/22b0ed37-903d-4b7d-9e34-b293982eadac" />
+<img width="700" height="394" alt="Spyn" src="https://github.com/user-attachments/assets/22b0ed37-903d-4b7d-9e34-b293982eadac" />  
+<sup> *Written by Acidic Pancakes </sup>  
+The second moon of Nethoon Spyn is a distorted moon shaped like an egg given it's large size  
+orbiting it is difficult you are very likely to crash your ship into the moon if you fly too close to  
+the surface so. Be wary.
 
 **Loost**  
 <img width="700" height="394" alt="Loost" src="https://github.com/user-attachments/assets/396f58fa-6b9c-4480-aa19-17564abc6742" />  
+<sup> *Written by Acidic Pancakes </sup>  
+The most distant moon of Nethoon. Loost is simply just a lonely world far away from the rest of  
+the system. A great place to refuel on interstellar missions and honestly not much else. 
 
 
 **WIP**   
