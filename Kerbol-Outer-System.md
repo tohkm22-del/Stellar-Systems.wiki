@@ -49,9 +49,3 @@ the surface so. Be wary.
 <sup> *Written by Acidic Pancakes </sup>  
 The most distant moon of Nethoon. Loost is simply just a lonely world far away from the rest of  
 the system. A great place to refuel on interstellar missions and honestly not much else. 
-
-
-**WIP**   
-<sup>Still writing </sup>  
-
-
