@@ -48,4 +48,13 @@ the surface so. Be wary.
 <img width="700" height="394" alt="Loost" src="https://github.com/user-attachments/assets/396f58fa-6b9c-4480-aa19-17564abc6742" />  
 <sup> *Written by Acidic Pancakes </sup>  
 The most distant moon of Nethoon. Loost is simply just a lonely world far away from the rest of  
-the system. A great place to refuel on interstellar missions and honestly not much else. 
+the system. A great place to refuel on interstellar missions and honestly not much else.  
+
+### Dwarf Planets  
+
+**Plos**  
+<img width="700" height="394" alt="Plos" src="https://github.com/user-attachments/assets/14f5082e-49bd-47b7-bde8-488cc2a02a62" />  
+Plos is a small, tholin-covered Eeloo. Plos has beautiful icy plains and nice red valleys. The rings of  
+Plos are made of ice and rock, along with a thin nitrogen haze. Plos is much smaller than Eeloo, with  
+a radius of around 100km. There are large hills and mountains, likely due to the weak icy structure  
+that Plos is made of.
