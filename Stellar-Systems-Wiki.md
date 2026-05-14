@@ -6,7 +6,7 @@ This wiki includes general info on systems, star and planets.
 For installation refer to the [StellarSystems](https://github.com/tohkm22-del/Stellar-Systems) page
 
 ## Overview
-8 systems, 9 stars, 24 planets, 4 dwarf planets and 26 moons.  
+8 systems, 9 stars, 24 planets, 4 dwarf planets and 26 moons, totaling 63 objects.
 
 **Systems**
 |  System | Analogue |
