@@ -71,7 +71,3 @@ Due to its icy nature, it goes through immense stretching and squeezing; it does
 Mrak is one beautiful place, a mountainous, cloudy, aurora-covered moon. Mrak's surface is made  
 of mostly iron oxides and ice, with traces of salt and tholins. The atmosphere of Mrak is made of  
 nitrogen and carbon dioxide; it is not inviting at all, while having a Kerbin-like blue atmosphere.
-
-
-**WIP**   
-<sup>Still writing </sup>  
