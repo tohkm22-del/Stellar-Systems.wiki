@@ -61,6 +61,9 @@ ice block. The interior of Ulos is getting stretched and squeezed, leading to cr
 
 **Arieon**  
 <img width="700" height="394" alt="Arieon" src="https://github.com/user-attachments/assets/ab72f027-c579-44c9-b293-0fc0baaeaeeb" />  
+Arieon is a iron ice moon with large craters and a thin atmosphere. Arieon's craters are mostly icy  
+with large chunks of iron scattered about. The interior of Arieon is mostly icy with a tiny iron core.  
+Due to its icy nature, it goes through immense stretching and squeezing; it doesn't have any geysers.
 
 
 **WIP**   
