@@ -48,7 +48,7 @@ Peros is a carbon and iron-rich asteroid.
 Yura is a tiny, rocky one eyed moon. Yura's surface is made of iron and rock, with no ice. The largest  
 crater, you could say eye, is called "Joc Crater".  
 
-<sup> Ruub Moons </sup>  
+<sup> Ruub's Moons </sup>  
 **Kerbos**   
 *No image provided  
 Kerbos is a elongated ice asteroid, within the rings of Ruub.  
@@ -63,7 +63,14 @@ ice block. The interior of Ulos is getting stretched and squeezed, leading to cr
 <img width="700" height="394" alt="Arieon" src="https://github.com/user-attachments/assets/ab72f027-c579-44c9-b293-0fc0baaeaeeb" />  
 Arieon is a iron ice moon with large craters and a thin atmosphere. Arieon's craters are mostly icy  
 with large chunks of iron scattered about. The interior of Arieon is mostly icy with a tiny iron core.  
-Due to its icy nature, it goes through immense stretching and squeezing; it doesn't have any geysers.
+Due to its icy nature, it goes through immense stretching and squeezing; it doesn't have any geysers.  
+
+
+**Mrak**  
+<img width="700" height="394" alt="Mrak" src="https://github.com/user-attachments/assets/23dba00e-d4d0-4ec8-9ccd-12f2dd804759" />  
+Mrak is one beautiful place, a mountainous, cloudy, aurora-covered moon. Mrak's surface is made  
+of mostly iron oxides and ice, with traces of salt and tholins. The atmosphere of Mrak is made of  
+nitrogen and carbon dioxide; it is not inviting at all, while having a Kerbin-like blue atmosphere.
 
 
 **WIP**   
