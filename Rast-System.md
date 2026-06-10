@@ -13,8 +13,7 @@ dioxide atmosphere pressurized to 98 atm.
 <img width="700" height="394" alt="Gevlo" src="https://github.com/user-attachments/assets/2ab8899f-bbdc-4073-aa15-cab3bafe8686" />  
 Gevlo shares many similarities with Kerbin, as it has oxygen, liquid water, and life! Gevlos shores  
 are covered in algae and shrubs, while the deeper in land are covered in trees and snow. Gevlo is  
-like Kerbin in its past, around 100-300 million years ago, due to its cold, ice age nature. The most  
-livable areas of Gevlo are near the equator, where the temperatures are high enough to support life.  
+in its ice age, around 10-30 million years ago, Gevlo was much more habitible.
 
 **Kunrau**  
 <img width="700" height="394" alt="Kunrau" src="https://github.com/user-attachments/assets/2dc78e60-0440-4f7f-bdc1-c7a116eb9427" />  
