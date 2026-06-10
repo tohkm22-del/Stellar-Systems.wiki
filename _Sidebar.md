@@ -1,5 +1,5 @@
 ## Stellar Systems Wiki  
-[**Home**](https://github.com/tohkm22-del/Stellar-Systems/wiki/Stellar-Systems-Wiki)
+[**Home**](https://github.com/tohkm22-del/Stellar-Systems/wiki)
 ### Systems  
 [Rast System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast-System)
 ### Expansions  
