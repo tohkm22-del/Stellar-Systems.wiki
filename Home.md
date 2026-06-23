@@ -1,5 +1,7 @@
 This wiki includes general info on systems, star and planets.  
-<img width="800" height="447" alt="image" src="https://github.com/user-attachments/assets/d3cbb95e-8f58-40d4-bcec-a8b439e1815e" />
+<img width="800" height="447" alt="image" src="https://github.com/user-attachments/assets/d3cbb95e-8f58-40d4-bcec-a8b439e1815e" />  
+
+Welcome! To Stellar Systems, a large interstellar mod that is in development and being updated regularly! Here you will find destinations like no other! And many new alien friends to make along the journey. There are places like hellish, toxic, and icy-cold planets; some of these planets are even habitable!
 
 
 ## Installation
