@@ -3,7 +3,7 @@ This wiki includes general info on systems, star and planets.
 
 
 ## Installation
-For installation refer to the [StellarSystems](https://github.com/tohkm22-del/Stellar-Systems) page
+For installation refer to the [StellarSystems](https://github.com/tohkm22-del/Stellar-Systems#Installation) page
 
 ## Overview
 8 systems, 9 stars, 24 planets, 4 dwarf planets and 26 moons, totaling 63 objects.
@@ -18,7 +18,7 @@ For installation refer to the [StellarSystems](https://github.com/tohkm22-del/St
 | Keppe| Trappist 1 |
 | Swarch |  No analogue |  
 |  Kau Ceti | Tau Ceti |
-| 40 Keridani | Epsilon Eridani |  
+| 40 Keridani | 40 Eridani |  
 
 ## Credits
 
