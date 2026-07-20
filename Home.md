@@ -17,7 +17,7 @@ For installation refer to the [StellarSystems](https://github.com/tohkm22-del/St
 | - | - |
 |  Rast | No analogue |
 | Xeroon | Alpha Centauri |
-| Orrion | Teide 1 |
+| Orrion | No analogue |
 | Noren | Upsilon Andromedae |
 | Keppe| Trappist 1 |
 | Swarch |  No analogue |  
