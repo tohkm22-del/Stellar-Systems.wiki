@@ -10,5 +10,5 @@ This page aims to show systems that are not released but will be soon.
 <img width="4599" height="380" alt="Soven" src="https://github.com/user-attachments/assets/9342d61a-d282-43cb-bd94-213a06783870" />  
 
 **Keppe** (Redone)  
-<img width="1000" height="400" alt="Keppe6" src="https://github.com/user-attachments/assets/5a063e99-6a23-43ba-9321-884a09d594c8" />
+<img width="1000" height="550" alt="Keppe6" src="https://github.com/user-attachments/assets/5a063e99-6a23-43ba-9321-884a09d594c8" />
 
