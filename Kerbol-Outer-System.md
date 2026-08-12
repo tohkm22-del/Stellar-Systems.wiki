@@ -35,7 +35,7 @@ icy marks jutting out, likely revealing new, fresh ice.
 <sup> *Written by Acidic Pancakes </sup>  
 The first moon of Nethoon Eybon is a liquid hydrocarbon moon with a permanent storm over its  
 largest sea. this gives it the appearance of an eye.
-one watching the the system.
+one watching the system.
 
 **Spyn**  
 <img width="700" height="394" alt="Spyn" src="https://github.com/user-attachments/assets/22b0ed37-903d-4b7d-9e34-b293982eadac" />  
