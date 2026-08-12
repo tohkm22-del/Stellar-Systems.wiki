@@ -1,4 +1,8 @@
 ## Overview
+<img width= "1000" height="520" alt="image" src="https://github.com/user-attachments/assets/0cda7455-ccbb-4e4d-b105-1f677eca49f6" />  
+
+<sup>Made by @RatchetKSP</sup>  
+
 Close to Kerbol at 2.7 KLY lies a unique F5V star called Rast. Rast contains 5 planets, Haed, Gevlo, Kunrau, Alkol and Ruub. 
 
 ### Planets  
