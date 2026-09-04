@@ -1,5 +1,7 @@
-## 🪐Stellar Systems Wiki  
+## Stellar Systems Wiki  
 [**Home**](https://github.com/tohkm22-del/Stellar-Systems/wiki)  
+
+[**Installation**](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
 
 [WIP Systems](https://github.com/tohkm22-del/Stellar-Systems/wiki/Work-In-Progress-Systems)
 ### Systems  
