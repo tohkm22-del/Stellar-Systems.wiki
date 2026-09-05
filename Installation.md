@@ -27,7 +27,7 @@ Follow this page correctly to install Stellar Systems with few bugs and to creat
 ### Step 1.  
 <img width="750" height="281" alt="image" src="https://github.com/user-attachments/assets/e32ccacd-250c-41d3-889f-c06924ddc698" />  
 
-Choose any one of the systems or all of the systems + StellarSystemsVx.x.x and click download. Wait for them to download.  
+Choose any one of the systems or all of the systems + StellarSystemsVx.x.x and click [download](https://github.com/tohkm22-del/Stellar-Systems/releases). Wait for them to download.  
 
 ### Step 2.  
 <img width="641" height="418" alt="Screenshot 2026-09-05 010127" src="https://github.com/user-attachments/assets/166dba90-25ff-4965-b238-6a64ec608d77" />  
