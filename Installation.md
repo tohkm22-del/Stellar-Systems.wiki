@@ -15,10 +15,10 @@ Follow this page correctly to install Stellar Systems with few bugs and to creat
 | Storage Space | 2GB+ |
 | OS | Windows |  
 
-###### Since my PC does not meet my set recommended requirements, I can not give viable information on what specs your PC has or what is better.
-
 >[!NOTE]
 >MacOS and Linux are untested  
+
+###### Since my PC does not meet my set recommended requirements, I can not give viable information on what specs your PC has or what is better.  
 
 ---  
 
