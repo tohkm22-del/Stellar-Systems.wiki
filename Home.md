@@ -1,4 +1,4 @@
-# Stellar Systems Wiki  
+# Stellar Systems Wiki  tard sandwhich
 This wiki includes general info on systems, star and planets.  
 <img width="800" height="447" alt="image" src="https://github.com/user-attachments/assets/d3cbb95e-8f58-40d4-bcec-a8b439e1815e" />  
 <sup>Made by @RatchetKSP</sup>  
