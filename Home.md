@@ -1,15 +1,21 @@
+<div align="center">  
+
 # Welcome to the Stellar Systems wiki!  
+</div>
 
 Stellar Systems is a large-scale interstellar planet pack made for the creative, bold KSP player who will do anything to put their Kerbals at risk. The Stellar Systems Wiki is meant to be a place where details on systems are shared, how to install and how to set up, as well as the creative process behind making planets, moons, and stars.  
 
+<div align="center">  
+
 ### Creative Concepts - Stunning Visuals - Alien Worlds  
+</div> 
 
 ---  
 
 ## Installation  
-For information regarding installation and compatibility, use the page linked below.  
+For information regarding installation and compatibility, use the page linked below. 
 [Installation](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
-[Compatibility](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
+[Compatibility](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 
 >CKAN is not supported.  
 >Compatibility page coming soon.  
@@ -23,4 +29,12 @@ Stellar Systems is the only planet pack currently released that contains a Proje
 · [Rast System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast-System)  
 · [Kerbol Outer Planets](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kerbol-Outer-System)  
 · [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
-> Large-scale revamps that include more pages and a more refined page layout are coming soon.
+> Large-scale revamps that include more pages and a more refined page layout are coming soon.  
+
+---
+
+## Producing and License information
+How I create assets and celestial bodies for Stellar Systems. Here information about what steps I go through with each texture and config and how I manage an entire interstellar mod*.  
+
+· [Texture Workflow](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
+· [License ](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
