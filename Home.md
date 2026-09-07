@@ -33,8 +33,9 @@ Stellar Systems is the only planet pack currently released that contains a Proje
 
 ---
 
-## Producing and License information
+## Texture and License information
 How I create assets and celestial bodies for Stellar Systems. Here information about what steps I go through with each texture and config and how I manage an entire interstellar mod*.  
 
 · [Texture Workflow](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 · [License ](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
+>License and Texture Workflow pages are coming soon.
