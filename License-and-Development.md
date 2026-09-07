@@ -13,6 +13,21 @@ This page aims to inform you about what you can and cannot do with Stellar Syste
 | EVE textures | Needs permission |
 | Third party assets | Follows original authors license |  
 
+<details>
+<summary><strong>What is allowed</strong></summary>
+
+<br> 
+You may use assets from Stellar Systems with explicit permission from Mystery Goo Drinker.  
+
+| Allowed: | Not Allowed: |
+|-|-|
+| Share with attribution given | Present Stellar Systems as your own work |
+| Create videos, streams, screenshots, etc |  Use assets from Stellar Systems elsewhere without permission |
+| Make private modifications | Share modified versions without permission |  
+>Assets downloaded or bought from third-party sources follow the original author's license.
+
+</details>
+
 ---  
 
 ## Unapproved modifications  
