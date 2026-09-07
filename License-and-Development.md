@@ -45,4 +45,4 @@ Any untested, unofficial patches are modifications of Stellar Systems and are no
 
 ## Stellar Systems development  
 Stellar Systems is a personal project developed in my free time that occasionally gets science definitions, configs, and textures from other people; otherwise, the bulk is all handled, created, and sorted by Mystery Goo Drinker.  
->By free time I mean the entire day
+>By free time I mean the entire day  
