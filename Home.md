@@ -38,4 +38,12 @@ How I create assets and celestial bodies for Stellar Systems. Here information a
 
 · [Texture Workflow](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 · [License ](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
->License and Texture Workflow pages are coming soon.
+>License and Texture Workflow pages are coming soon.  
+
+---  
+
+<div align="center">
+
+###### THINK DIFFERENTLY · EXPLORE DIFFERENTLY · CRASH DIFFERENTLY  
+**Stellar Systems is for the bold.**
+</div>
