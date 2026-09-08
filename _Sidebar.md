@@ -10,7 +10,7 @@
 
 ### Wiki  
 
-[Rast](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast)  
+[Rast System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast-System)  
 
 [Kerbol Outer System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kerbol-Outer-System)  
 
