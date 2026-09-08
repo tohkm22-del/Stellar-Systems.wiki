@@ -103,7 +103,7 @@ Remember to never give up; always ask for help when you have an issue so that yo
 
 ---  
 
-| <img width="700" height="391" alt="Screenshot 2026-08-27 151720" src="https://github.com/user-attachments/assets/90c47fe4-d168-4353-9705-4c5d3b3f78c7" /> |
+| <img width="500" height="281" alt="Screenshot 2026-08-27 151720" src="https://github.com/user-attachments/assets/90c47fe4-d168-4353-9705-4c5d3b3f78c7" /> |
 |-|
 | <sup>Above the cloud tops of Hael, the gas dwarf of 40 Keridani C</sup>
 
