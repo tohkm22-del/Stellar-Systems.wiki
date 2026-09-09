@@ -57,4 +57,7 @@ the system. A great place to refuel on interstellar missions and honestly not mu
 Plos is a small, tholin-covered Eeloo. Plos has beautiful icy plains and nice red valleys. The rings of  
 Plos are made of ice and rock, along with a thin nitrogen haze. Plos is much smaller than Eeloo, with  
 a radius of around 100km. There are large hills and mountains, likely due to the weak icy structure  
-that Plos is made of.
+that Plos is made of.  
+
+>[!IMPORTANT]
+>Page is not going to be updated until release
