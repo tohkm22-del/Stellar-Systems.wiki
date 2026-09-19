@@ -95,7 +95,7 @@ Known issues that can occur with Stellar Systems.
 | Crash while loading | Ran out of RAM | Reduce mods and performance heavy visual mods |
 | Long loading times | Kopernicus cache and texture loading | Wating for KSP to load |
 
->Need more help? Ask in the [Discord](https://discord.gg/7gJw6GxX) server.  
+>Need more help? Ask in the [Discord](https://discord.gg/6YpRmmMRrs) server.  
 
 ---
 
