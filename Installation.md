@@ -24,6 +24,8 @@ Follow this page correctly to install Stellar Systems with few bugs and to creat
 
 ## Download Steps  
 
+> Make sure to delete any previous versions of Stellar Systems before installing the latest version.
+
 ### Step 1.  
 <img width="750" height="281" alt="image" src="https://github.com/user-attachments/assets/e32ccacd-250c-41d3-889f-c06924ddc698" />  
 
