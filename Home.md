@@ -27,7 +27,6 @@ Extra in-depth detail about each original system.
 Stellar Systems is the only planet pack currently released that contains a Project Hail Mary expansion!  
 
 · [Rast System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast-System)  
-· [Kerbol Outer Planets](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kerbol-Outer-System)  
 · [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
 > Large-scale revamps that include more pages and a more refined page layout are coming soon.  
 
