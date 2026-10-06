@@ -1,4 +1,4 @@
-<img width= "1000" height="420" alt="image" src="https://github.com/user-attachments/assets/0cda7455-ccbb-4e4d-b105-1f677eca49f6" />  
+<img width= "800" height="420" alt="image" src="https://github.com/user-attachments/assets/0cda7455-ccbb-4e4d-b105-1f677eca49f6" />  
 
 >Made by @RatchetKSP  
 
