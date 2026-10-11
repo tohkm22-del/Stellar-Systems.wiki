@@ -12,6 +12,6 @@
 
 [Rast](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast)  
 
-[Xeroon AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/XeroonAB)  
+[Xeroon AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/Xeroon-AB)  
 
 [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
