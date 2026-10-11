@@ -1,4 +1,4 @@
-Rast is an F8 star that is well within its main-sequence stage and is very reminiscent of Kerbol.  
+Xeroon AB is a binary B(*V) and K(*V)-type close to Rast and Kerbol. There are multiple planets per binary star, offering a great place to explore for the interstellar traveller.
 
 >[!IMPORTANT]  
 >Rast is close to Kerbol and it offers many worlds to explore.  
