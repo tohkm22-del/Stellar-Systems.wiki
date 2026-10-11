@@ -10,6 +10,6 @@
 
 ### Wiki  
 
-[Rast System](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast-System)  
+[Rast](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast)  
 
 [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
