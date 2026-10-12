@@ -74,6 +74,28 @@ It isn't the most pleasant place to live, but one of the best within the Xeroon 
 *No image provided  
 Cobel is a small rocky moon in an elliptical orbit around Vorune; nothing that interesting about it.
 
+### Boryn
+*No image provided  
+Boryn is a dark, rocky dwarf planet with thin ice layers forming on higher terrain.
+
+### Biioe
+*No image provided  
+Biioe is a beautiful icy white planet with a snowy surface. Biioe has a massive ring system around it,  
+one of the biggest around any planet found.
+
+#### Coyrn
+*No image provided  
+Coyrn is a lumpy rock-ice moon. Coyrn has a small atmosphere made when ice sublimates off, and dust  
+is carried with it, producing a brown atmosphere and a thin gas ring around Biioe. 
+
+#### Vyros
+*No image provided  
+Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.
+
+### Xaiearon
+*No image provided  
+Xaiearon is a large planet made from the leftovers around Xeroon AB; it's much larger than Kerbin and  
+is close to zero degrees celsius.
 
 ---  
 
