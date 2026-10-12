@@ -71,42 +71,50 @@ Vune is a Eve-like world, but with a much thicker atmosphere and sulphur-yellow 
 is extremely thick and hot, much hotter than Eve's, and the pressures are around 10x thicker than Eve's!
 
 ### Bokel
+<img width="700" height="394" alt="Screenshot 2026-10-12 191439" src="https://github.com/user-attachments/assets/cdd01238-69c3-40fe-a5d0-b0ad4b39e302" />  
 
 
 Bokel is a boring rocky planet orbiting past Vune and within the habitable zone. Sadly, Bokel is airless  
 and similar to a large Moho.
 
 ### Vorune
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 191510" src="https://github.com/user-attachments/assets/59fe57fd-fe4c-4c3d-bbc2-be1e2f7aca80" />  
+
 Vorune is a interesting world; it's quite cold, yet it has a rocky surface, lakes of liquid water, and life!  
 It isn't the most pleasant place to live, but one of the best within the Xeroon system.
 
 #### Cobel
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 191728" src="https://github.com/user-attachments/assets/64ee036b-27b6-43ab-8761-7261e79b1107" />  
+
 Cobel is a small rocky moon in an elliptical orbit around Vorune; nothing that interesting about it.
 
 ### Boryn
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 191807" src="https://github.com/user-attachments/assets/7ad7d914-8a1d-498e-bfe9-8bf1126a10e0" />  
+
 Boryn is a dark, rocky dwarf planet with thin ice layers forming on higher terrain.
 
 ### Biioe
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 191944" src="https://github.com/user-attachments/assets/557f7334-21ed-4a8b-acf6-de41a07c79d6" />  
+
 Biioe is a beautiful icy white planet with a snowy surface. Biioe has a massive ring system around it,  
 one of the biggest around any planet found.
 
 #### Coyrn
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 192115" src="https://github.com/user-attachments/assets/dc900d20-972f-49bb-ae1e-f0668b64247b" />  
+
 Coyrn is a lumpy rock-ice moon. Coyrn has a small atmosphere made when ice sublimates off, and dust  
 is carried with it, producing a brown atmosphere and a thin gas ring around Biioe. 
 
 #### Vyros
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 192435" src="https://github.com/user-attachments/assets/55baf456-2a57-410d-8339-87390fa4631f" />  
+
 Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.  
 
 ## Xeroon AB  
 
 ### Xaiearon
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 192502" src="https://github.com/user-attachments/assets/93669936-f1af-431a-a1d9-d29bd7ea57d0" />  
+
 Xaiearon is a large planet made from the leftovers around Xeroon AB; it's much larger than Kerbin and  
 is close to zero degrees celsius.
 
