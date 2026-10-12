@@ -16,23 +16,24 @@ Rast is an F8 star that is well within its main-sequence stage and is very remin
 ### Haed  
 <img width="700" height="394" alt="Haed" src="https://github.com/user-attachments/assets/4f51f49c-9aa1-469d-ad81-b85ffd8b98e0" />  
 
-Haed a super-heated, super Kerbin. Over 2 Kerbins wide with nearly 2g gravity, Haed is truly not a  
+Haed is a super-heated, super Kerbin. Over 2 Kerbins wide with nearly 2g gravity, Haed is truly not a  
 place to visit. The planet's temperatures can reach up to 600℃, with its heat trapped by a carbon  
 dioxide atmosphere pressurized to 98 atm.  
 
 ### Gevlo  
-<img width="700" height="394" alt="Gevlo" src="https://github.com/user-attachments/assets/2ab8899f-bbdc-4073-aa15-cab3bafe8686" /> 
+<img width="700" height="394" alt="Screenshot 2026-10-12 183420" src="https://github.com/user-attachments/assets/bec465d5-2baa-4a8b-8bc5-77b2e1f2bc8a" />  
  
 Gevlo shares many similarities with Kerbin, as it has oxygen, liquid water, and life! Gevlos shores  
 are covered in algae and shrubs, while the deeper in land are covered in trees and snow. Gevlo is  
 in its ice age, around 10-30 million years ago, Gevlo was much more habitible.  
 
 #### Peros   
-*No image provided  
+<img width="560" height="324" alt="Screenshot 2026-10-12 190518" src="https://github.com/user-attachments/assets/e493d5cf-e6f0-4425-a4c9-820f5f8fd295" />  
+
 Peros is a carbon and iron-rich asteroid.  
 
 ### Kunrau  
-<img width="700" height="394" alt="Kunrau" src="https://github.com/user-attachments/assets/2dc78e60-0440-4f7f-bdc1-c7a116eb9427" />  
+<img width="700" height="394" alt="Screenshot 2026-10-12 183602" src="https://github.com/user-attachments/assets/2d885c9c-fb6e-430b-9496-f24dc9ac9811" />  
 
 Kunrau is a small icy planet reminiscent of a clouded Duna. The clouds of Kunrau are made of  
 nitrogen and water, with the cloud tops containing large chunks of  ice. Kunraus large auroras  
@@ -59,8 +60,9 @@ to its high mass and radius, it has a large ring system along with 3 large moons
 of Ruub as a giant ruby or strawberry.  
 
 #### Kerbos  
-*No image provided  
-Kerbos is a elongated ice asteroid, within the rings of Ruub.  
+<img width="560" height="324" alt="Screenshot 2026-10-12 183635" src="https://github.com/user-attachments/assets/03afe40e-1605-4b69-95f4-211c4f706f10" />  
+
+Kerbos is a elongated ice asteroid within the rings of Ruub.  
 
 #### Ulos   
 <img width="560" height="324" alt="Ulos" src="https://github.com/user-attachments/assets/6c37bcd3-3ef5-4dce-b392-07f0258700d8" />  
@@ -78,7 +80,7 @@ Due to its icy nature, it goes through immense stretching and squeezing; it does
 
 
 #### Mrak
-<img width="560" height="324" alt="Mrak" src="https://github.com/user-attachments/assets/23dba00e-d4d0-4ec8-9ccd-12f2dd804759" />  
+<img width="560" height="324" alt="Screenshot 2026-10-12 183530" src="https://github.com/user-attachments/assets/1d5e3e1d-5747-468b-8786-c6437c538b42" />  
 
 Mrak is one beautiful place, a mountainous, cloudy, aurora-covered moon. Mrak's surface is made  
 of mostly iron oxides and ice, with traces of salt and tholins. The atmosphere of Mrak is made of  
