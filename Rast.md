@@ -20,6 +20,12 @@ Haed is a super-heated, super Kerbin. Over 2 Kerbins wide with nearly 2g gravity
 place to visit. The planet's temperatures can reach up to 600℃, with its heat trapped by a carbon  
 dioxide atmosphere pressurized to 98 atm.  
 
+#### Ven
+<img width="560" height="324" alt="Screenshot 2026-10-12 183727" src="https://github.com/user-attachments/assets/2ea3a712-ae92-4209-8482-183b9c95f70c" />  
+
+Ven is a purple-gray rocky dwarf planet. Ven has sides covered in purple terrain,  
+with the rest being standard gray rock.
+
 ### Gevlo  
 <img width="700" height="394" alt="Screenshot 2026-10-12 183420" src="https://github.com/user-attachments/assets/bec465d5-2baa-4a8b-8bc5-77b2e1f2bc8a" />  
  
