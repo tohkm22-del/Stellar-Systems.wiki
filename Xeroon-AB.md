@@ -60,6 +60,20 @@ Craon doesn't offer much, apart from a fast spin and lots of rock to use.
 Vune is a Eve-like world, but with a much thicker atmosphere and sulphur-yellow colour. The atmosphere  
 is extremely thick and hot, much hotter than Eve's, and the pressures are around 10x thicker than Eve's!
 
+### Bokel
+*No image provided
+Bokel is a boring rocky planet orbiting past Vune and within the habitable zone. Sadly, Bokel is airless  
+and similar to a large Moho.
+
+### Vorune
+*No image provided
+Vorune is a interesting world; it's quite cold, yet it has a rocky surface, lakes of liquid water, and life!  
+It isn't the most pleasant place to live, but one of the best within the Xeroon system.
+
+#### Cobel
+*No image provided  
+Cobel is a small rocky moon in an elliptical orbit around Vorune; nothing that interesting about it.
+
 
 ---  
 
