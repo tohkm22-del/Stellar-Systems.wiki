@@ -14,54 +14,65 @@ Xeroon AB is a binary A2V and K1V-type star that is close to Rast and Kerbol.
 ## Xeroon A
 
 ### Eual  
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 183337" src="https://github.com/user-attachments/assets/111bb669-07ef-4a02-ad12-a177af035a05" />  
+
 Eual is a hot, rocky planet covered in volcanic materials and metals. There is nothing else interesting  
 apart from the metal and distance to Xeroon A.
 
 ### Euba  
+<img width="700" height="394" alt="Screenshot 2026-10-12 190631" src="https://github.com/user-attachments/assets/f272c311-af92-4bd8-bb4d-201808affac3" />  
+
 *No image provided
-Euba is a small hycean planet with massive rings. Euba has a massive ring system that makes for  
-quite the view from above its thick cloud tops.
+Euba is a small hycean planet with massive rings. Euba has a massive ring  
+system that makes for quite the view from above its thick cloud tops.
 
 ### Myrr
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 190800" src="https://github.com/user-attachments/assets/ae68edc1-7a0c-4160-8065-bc810ec42fa4" />  
+
 Myrr is very similar to Duna, just that it has slightly less iron oxide and is much, much larger.  
 Myrr has dunes of sand and rocks with a Kerbin-like blue sky adorned with a light cloud cover.
 
 #### Eymn
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 191035" src="https://github.com/user-attachments/assets/823dead2-de09-44c4-b4cd-20db36a66496" />
+
 Eymn is the rocky, ice-covered canyon moon of Myrr. Eymn orbits close to Myrr, getting stretched,  
 leading to a cold magma underneath its rock-ice crust. The most interesting feature of Eymn is a  
 canyon that runs across its equator; do we know how it formed? No.
 
+### Craon
+<img width="700" height="394" alt="Screenshot 2026-10-12 191103" src="https://github.com/user-attachments/assets/eb85a256-ce04-4131-ab9a-18af74fcdd9a" />  
+
+Craon is an oblate, fast-spinning rocky dwarf planet orbiting on the outskirts of the Xeroon A system.  
+Craon doesn't offer much, apart from a fast spin and lots of rock to use.
+
 ### Mexyk
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 191137" src="https://github.com/user-attachments/assets/8e9bb432-9461-457b-bf5f-8b9e410f2b3f" />
+
 Mexyk is a large blue ice giant with a massive ring system around it. Mexyk is made of typical  
 ice giant material, with an interesting amount of nitrogen in its upper atmosphere.
 
 #### Cyrox
-*No image provided  
+<img width="700" height="394" alt="Screenshot 2026-10-12 191257" src="https://github.com/user-attachments/assets/dcc875ab-b550-473a-b9bf-0b9e39cd8e3d" />
+
 Cyrox is a small, boring oblate asteroid.
 
 #### Myel  
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 191215" src="https://github.com/user-attachments/assets/44e00244-33d4-44ca-834a-ed4fe32ecdcd" />  
+
 Myel is a icy, tholin and nitrogen-ice covered moon. There is white nitrogen ice terrain and old  
 mountains covered in red tholins; some terrain also looks newer, possibly hinting at an active surface. 
-
-### Craon
-*No image provided  
-Craon is an oblate, fast-spinning rocky dwarf planet orbiting on the outskirts of the Xeroon A system.  
-Craon doesn't offer much, apart from a fast spin and lots of rock to use.
 
 ## Xeroon B  
 
 ### Vune
-*No image provided
+<img width="700" height="394" alt="Screenshot 2026-10-12 191404" src="https://github.com/user-attachments/assets/5a10c62d-94c4-4a69-a034-0158d0f4779d" />  
+
 Vune is a Eve-like world, but with a much thicker atmosphere and sulphur-yellow colour. The atmosphere  
 is extremely thick and hot, much hotter than Eve's, and the pressures are around 10x thicker than Eve's!
 
 ### Bokel
-*No image provided
+
+
 Bokel is a boring rocky planet orbiting past Vune and within the habitable zone. Sadly, Bokel is airless  
 and similar to a large Moho.
 
@@ -90,7 +101,9 @@ is carried with it, producing a brown atmosphere and a thin gas ring around Biio
 
 #### Vyros
 *No image provided  
-Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.
+Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.  
+
+## Xeroon AB  
 
 ### Xaiearon
 *No image provided  
