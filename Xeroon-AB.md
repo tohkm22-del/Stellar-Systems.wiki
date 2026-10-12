@@ -1,7 +1,13 @@
-Xeroon AB is a binary B(*V) and K(*V)-type close to Rast and Kerbol. There are multiple planets per binary star, offering a great place to explore for the interstellar traveller.
+<img width="800" height="680" alt="image" src="https://github.com/user-attachments/assets/63739209-1e9e-41f5-b401-cee160d6cda8" />
+
+>Made by @RatchetKSP  
+
+---  
+
+Xeroon AB is a binary A2V and K1V-type star that is close to Rast and Kerbol.
 
 >[!IMPORTANT]  
->Rast is close to Kerbol and it offers many worlds to explore.  
+>There are multiple planets per binary star, offering a great place to explore for the interstellar traveller.
 
 ---  
 
@@ -34,20 +40,26 @@ Mexyk is a large blue ice giant with a massive ring system around it. Mexyk is m
 ice giant material, with an interesting amount of nitrogen in its upper atmosphere.
 
 #### Cyrox
-*No image provided
-Cyrox is a small boring oblate asteroid.
+*No image provided  
+Cyrox is a small, boring oblate asteroid.
 
 #### Myel  
 *No image provided
-Myel is a icy, tholin and nitrogen ice covered moon. There is white nitrogen ice terrain and old  
+Myel is a icy, tholin and nitrogen-ice covered moon. There is white nitrogen ice terrain and old  
 mountains covered in red tholins; some terrain also looks newer, possibly hinting at an active surface. 
 
 ### Craon
 *No image provided  
-on is an oblate, fast-spinning rocky dwarf planet orbiting on the outskirts of the Xeroon A system.  
+Craon is an oblate, fast-spinning rocky dwarf planet orbiting on the outskirts of the Xeroon A system.  
 Craon doesn't offer much, apart from a fast spin and lots of rock to use.
 
 ## Xeroon B  
+
+### Vune
+*No image provided
+Vune is a Eve-like world, but with a much thicker atmosphere and sulphur-yellow colour. The atmosphere  
+is extremely thick and hot, much hotter than Eve's, and the pressures are around 10x thicker than Eve's!
+
 
 ---  
 
