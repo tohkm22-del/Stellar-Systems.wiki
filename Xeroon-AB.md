@@ -117,6 +117,8 @@ Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.
 Xaiearon is a large planet made from the leftovers around Xeroon AB; it's much larger than Kerbin and  
 is close to zero degrees celsius.
 
+> Some content shown here are only present in the unreleased V3.0.0 version
+
 ---  
 
 <div align="center">
