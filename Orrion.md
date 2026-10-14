@@ -1,4 +1,4 @@
-Orrion is a L(*V) brown dwarf, it is on the hotter side of brown dwarfs emitting a pink glow. 
+Orrion is a L3V brown dwarf, it is on the hotter side of brown dwarfs emitting a pink glow. 
 
 >[!IMPORTANT]  
 >Orrion is quite small, but it is further away, this may require the need of better precision and speed.  
