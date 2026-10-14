@@ -4,7 +4,7 @@
 
 ---  
 
-Xeroon AB is a binary A2V and K1V-type star that is close to Rast and Kerbol.
+Xeroon AB is a binary A2V and K1V star that is close to Rast and Kerbol.
 
 >[!IMPORTANT]  
 >There are multiple planets per binary star, offering a great place to explore for the interstellar traveller.
