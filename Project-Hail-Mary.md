@@ -5,13 +5,13 @@ Adds Adrian and Erid from Projet Hail Mary.
 ---
 
 ### Adrian  
-<img width="700" height="394" alt="Adrian" src="https://github.com/user-attachments/assets/611bda75-94e2-4fff-a7e6-975f3607634f" />  
+<img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/194bcb27-5902-42e7-ae5d-91e4d6ec5df9" />  
 
 Adrian, the green Jool-like super-Kerbin. Adrian may have a biological presence in its upper  
 atmosphere; it is suspected that this life on Adrian can kill Astrophage.  
 
 ### Erid  
-<img width="700" height="394" alt="Erid" src="https://github.com/user-attachments/assets/57b38ecc-4f46-47fc-92f7-dd2513da5e79" />  
+<img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/996f3542-13ff-4b30-a500-bd996587d777" />  
 
 Erid is a large, hot, ammonia ball, with rings! Erid may have complex life forms on its hot  
 surface, and there is also water under its thick atmosphere. Erid's atmosphere is approximately  
