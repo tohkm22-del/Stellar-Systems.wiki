@@ -92,7 +92,7 @@ Mrak is one beautiful place, a mountainous, cloudy, aurora-covered moon. Mrak's 
 of mostly iron oxides and ice, with traces of salt and tholins. The atmosphere of Mrak is made of  
 nitrogen and carbon dioxide; it is not inviting at all, while having a Kerbin-like blue atmosphere.  
 
-> Some content shown here are only present in the unreleased V3.0.0 version
+> Some content shown here is only present in the unreleased V3.0.0 version
 
 ---  
 
