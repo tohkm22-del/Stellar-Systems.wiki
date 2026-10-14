@@ -45,12 +45,13 @@ gets barely any heat and light from Orrion at this distance; it's much colder
 here than it is around even Jool! Thestus' upper layers are made of gases like  
 methane and ammonia, with the lower layers being made of more hydrogen and helium. 
 
-#### Volum
+#### Yvem
 *No image provided  
-Volum, the hilly dwarf planet in Voxhem's L4 point. Volum has a purple, cratered  
-surface with large flat areas and small mountains around the substellar point.  
-Surrounded by mountains is an area with rare crystals that are abundant there,  
-turning it into a purple spot. 
+Yvem is a small, boring icy asteroid, much like its twin Myax. It's mostly made of nitrogen and oxygen ice.
+
+#### Myax
+*No image provided  
+Much like Yvem, Myax is another boring icy asteroid made of the same material.
 
 > Some content shown here are only present in the unreleased V3.0.0 version
 
