@@ -31,7 +31,26 @@ Surrounded by mountains is an area with rare crystals that are abundant there,
 turning it into a purple spot. 
 
 ### Xoumi
-*No image provided    
+*No image provided  
+Xoumi is a frozen ball of water, covered in craters and frozen-over canyons.  
+There is a spot around a canyon on Xoumi that is covered in spores; this is  
+caused by a panspermia event. This is bad. This spore variant can survive the  
+vacuum of space; it could get launched off of Xoumi and head off to Kerbin  
+completely unaffected.
+
+### Thestus
+*No image provided  
+Thestus, the small gas giant orbiting very far away from Orrion. Thestus  
+gets barely any heat and light from Orrion at this distance; it's much colder  
+here than it is around even Jool! Thestus' upper layers are made of gases like  
+methane and ammonia, with the lower layers being made of more hydrogen and helium. 
+
+#### Volum
+*No image provided  
+Volum, the hilly dwarf planet in Voxhem's L4 point. Volum has a purple, cratered  
+surface with large flat areas and small mountains around the substellar point.  
+Surrounded by mountains is an area with rare crystals that are abundant there,  
+turning it into a purple spot. 
 
 > Some content shown here are only present in the unreleased V3.0.0 version
 
