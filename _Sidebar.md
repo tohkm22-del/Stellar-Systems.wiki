@@ -14,4 +14,6 @@
 
 [Xeroon AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/Xeroon-AB)  
 
+[Orrion](https://github.com/tohkm22-del/Stellar-Systems/wiki/Orrion)
+
 [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
