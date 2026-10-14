@@ -18,7 +18,7 @@ surface, and there is also water under its thick atmosphere. Erid's atmosphere i
 29 times that of Kerbin's; the temperatures are around 200℃. It is highly unlikely that there is life  
 of any kind here, but nothing is as resilient as life!  
 
-> Some content shown here are only present in the unreleased V3.0.0 version
+> Some content shown here is only present in the unreleased V3.0.0 version
 
 ---  
 
