@@ -14,8 +14,8 @@ Stellar Systems is a large-scale interstellar planet pack made for the creative,
 
 ## Installation  
 For information regarding installation and compatibility, use the page linked below.  
-[Installation](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
-[Compatibility](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
+· [Installation](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
+· [Compatibility](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 
 >CKAN is not supported.  
 >Compatibility page coming soon.  
