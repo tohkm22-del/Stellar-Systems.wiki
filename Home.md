@@ -26,6 +26,7 @@ For information regarding installation and compatibility, use the page linked be
 Extra in-depth detail about each original system.  
 Stellar Systems is the only planet pack currently released that contains a Project Hail Mary expansion!  
 
+· [Kulran AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kulran-AB)  
 · [Rast](https://github.com/tohkm22-del/Stellar-Systems/wiki/Rast)  
 · [Xeroon AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/Xeroon-AB)  
 · [Orrion](https://github.com/tohkm22-del/Stellar-Systems/wiki/Orrion)  
