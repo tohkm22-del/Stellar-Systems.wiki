@@ -10,38 +10,44 @@ Kulran AB is a binary L(*V) L(*V) brown dwarf system, 0.68 LY away from Kerbol.
 ### Isekar
 *No image provided  
 
-Mexyk is a large blue ice giant with a massive ring system around it. Mexyk is made of typical  
-ice giant material, with an interesting amount of nitrogen in its upper atmosphere.
+Isekar is a cold, tidally locked ice world around Alberon. Isekar's substellar point is the only  
+place hot enough for ice to melt and form lakes of liquid water. Interestingly, Isekar's  
+substellar point is devoid of life; the only place with life is the terminator line. The life  
+there is just dry grass that may die soon.
 
 #### Rahio
 *No image provided  
 
-Cyrox is a small, boring oblate asteroid.
+Rahio is a small icy dwarf planet orbiting between Isekar and Venvio. There is not much to  
+say about Rahio; it's just an average ice ball.  
 
 ### Venvio  
 *No image provided   
 
-Myel is a icy, tholin and nitrogen-ice covered moon. There is white nitrogen ice terrain and old  
-mountains covered in red tholins; some terrain also looks newer, possibly hinting at an active surface. 
+Venvio is another icy planet, but its front side is covered in frozen lava. Venvio  
+is a striking contrast of icy white and dark cooled lava; the cooled lava is starting to form  
+a thin layer of ice over it, so in the future Venvio may become an ice-covered planet.  
 
 ## Kulran B (Alyss)  
 
 ### Arcus
 *No image provided    
 
-Biioe is a beautiful icy white planet with a snowy surface. Biioe has a massive ring system around it,  
-one of the biggest around any planet found.
+Arcus is a Duna-like planet with frequent snowstorms and a dusty, sand-covered surface. Arcus is  
+still quite cold, even though it is very close to Alyss. Arcus has dunes of dry sand and a frozen  
+night side; dust storms form over this surface very frequently.  
 
 ### Ieure
 *No image provided    
 
-Coyrn is a lumpy rock-ice moon. Coyrn has a small atmosphere made when ice sublimates off, and dust  
-is carried with it, producing a brown atmosphere and a thin gas ring around Biioe. 
+Ieure is a massive ice giant orbiting past Alyss' gas disk. Ieure can be seen from anywhere around Alyss,  
+and can also be seen from Alberon! Ieure has a big ring system and a small moon orbiting it.
 
 #### Vivio
 *No image provided  
 
-Vyros is a large icy moon. Nothing much here, just methane and nitrogen ice.  
+Vivio is a tiny rock ice moon with a very weak structure. There is not much to say about Vivio; it's  
+like a rockier Rahio.
 
 > Some content shown here is only present in the unreleased V3.0.0 version
 
