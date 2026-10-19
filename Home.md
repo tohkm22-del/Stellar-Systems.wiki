@@ -48,5 +48,5 @@ How I create assets and celestial bodies for Stellar Systems. Here is informatio
 ###### THINK DIFFERENTLY · EXPLORE DIFFERENTLY · CRASH DIFFERENTLY  
 **Stellar Systems is for the bold.**  
 
-[ㅤ](https://github.com/tohkm22-del/Stellar-Systems/wiki/whats-yur-favoutire-boloc-in-minceraft%3F%3F%3F%3F%3F)  
+##### [ㅤ](https://github.com/tohkm22-del/Stellar-Systems/wiki/whats-yur-favoutire-boloc-in-minceraft%3F%3F%3F%3F%3F)  
 </div>  
