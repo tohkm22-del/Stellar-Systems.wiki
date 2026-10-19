@@ -1,4 +1,10 @@
-Kulran AB is a binary L(*V) L(*V) brown dwarf system, 0.68 LY away from Kerbol.
+<img width="750" height="630" alt="image" src="https://github.com/user-attachments/assets/c3dc67d3-0b6c-4d6e-adf9-e9c47a3116b9" />  
+
+>Made by @MysteryGooDrinker  
+
+---
+
+Kulran AB is a binary L4V L6V brown dwarf system, 0.68 LY away from Kerbol.
 
 >[!IMPORTANT]  
 >Kulran AB is a low mass, low fuel system less than a LY from Kerbol, it is a great place for someones first interstellar mission.  
