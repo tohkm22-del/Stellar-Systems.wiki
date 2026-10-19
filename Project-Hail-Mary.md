@@ -1,13 +1,13 @@
 Adds Adrian and Erid from Projet Hail Mary.  
 >[!IMPORTANT]
->Adrian and Erid are based on the movie version and extra information and info from the book.
+>Adrian and Erid are based on the movie version and extra information from the book.
 
 ---
 
 ### Adrian  
 <img width="700" height="394" alt="image" src="https://github.com/user-attachments/assets/194bcb27-5902-42e7-ae5d-91e4d6ec5df9" />  
 
-Adrian, the green Jool-like super-Kerbin. Adrian may have a biological presence in its upper  
+Adrian, the green Jool-like super-Kerbin. Adrian has a biological presence in its upper  
 atmosphere; it is suspected that this life on Adrian can kill Astrophage.  
 
 ### Erid  
