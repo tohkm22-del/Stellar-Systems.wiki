@@ -7,67 +7,75 @@ Noren is the Kerbals, north star. Noren is a bright K-type hosting 4 gas giants.
 
 ### Droag  
 *No image provided  
-Isekar is a cold, tidally locked ice world around Alberon. Isekar's substellar point is the only  
-place hot enough for ice to melt and form lakes of liquid water. Interestingly, Isekar's  
-substellar point is devoid of life; the only place with life is the terminator line. The life  
-there is just dry grass that may die soon.
+Droag is a large, hot Jool; it has clouds of hydrogen and helium with quite a lot  
+of vapourised rock.
 
 #### Jannes  
 *No image provided  
-Rahio is a small icy dwarf planet orbiting between Isekar and Venvio. There is not much to  
-say about Rahio; it's just an average ice ball.  
+Jannes is a small rocky moon, nothing all that interesting, although its orbit is  
+pretty wonky. Jannes' surface is made of rock and lots of dust; there are some  
+orangey spots here and there. It's most likely that that is some ice or type of metal.
 
 ### Heloon  
 *No image provided  
-Venvio is another icy planet, but its front side is covered in frozen lava. Venvio  
-is a striking contrast of icy white and dark cooled lava; the cooled lava is starting to form  
-a thin layer of ice over it, so in the future Venvio may become an ice-covered planet.  
+Heloon is a temperate ice giant; it has habitable conditions in its upper atmosphere.  
+In fact, it has oxygen in the upper atmosphere! So, hypothetically, you could set up  
+bases up there and live, although the wind speeds are quite strong.
 
 #### Crav  
 *No image provided  
-Arcus is a Duna-like planet with frequent snowstorms and a dusty, sand-covered surface. Arcus is  
-still quite cold, even though it is very close to Alyss. Arcus has dunes of dry sand and a frozen  
-night side; dust storms form over this surface very frequently.  
+Crav looks like it has been scratched by a cat, since it is covered in cracks and large  
+craters. Crav has rock and a thin layer of ice forming on top. There is a thin haze  
+produced by sublimating ice; it doesn't affect anything, though.  
 
 #### Zoven  
 *No image provided  
-Ieure is a massive ice giant orbiting past Alyss' gas disk. Ieure can be seen from anywhere around Alyss,  
-and can also be seen from Alberon! Ieure has a big ring system and a small moon orbiting it.
+Zoven is a toxic place; it is extremely toxic, almost anything will corrode or vaporize,  
+and anything living will die on contact with its atmosphere. Zoven has a boring brown  
+rocky surface with nothing interesting to give, apart from its toxicity. There is a thin  
+fog layer that forms and stays for days on end, and above that is a thin cloud layer.
 
 #### Oreme
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Oreme is a boring oblate dwarf planet; it is close to being an asteroid.
 
 ### Kaas
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Kaas is another ice giant; it has a lot of methane in its upper atmosphere  
+and has a big ring system. Kaas is just a basic ice giant with a nice  
+Jool-like green colour.
 
 #### Vosk
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Vosk has a weak rock-ice structure that leads to it being oblate. There are  
+fields of cracks and flats that fill in the cratered surface.
 
 #### Contriax
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Contriax is one of the best places to be in the Noren system; it is still cold,  
+but not too cold, and there are lakes of liquid water. Contriax has an icy surface  
+with snowy clouds and thin cirrus high up. The lakes are quite calm, not making  
+much noise, and are a nice place to relax and watch Kaas.
 
 ### Thaan
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Thaan is a frigid ice giant orbiting in the outskirts of the Noren system. Thaan  
+has ammonia, hydrogen, and helium clouds, with a lot of tholins floating around.  
+The most interesting part of Thaan is its massive ring system; it is around 4x wider  
+than Thaan itself!
 
 #### Aaer
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Aaer is a small planet getting stretched and squeezed by Thaan; this leads to geysers  
+on the south pole. The surface of Aaer is covered in ice and more ice, nothing else.  
+There is a small subsurface ocean which supplies the geysers.  
 
 #### Mede
 *No image provided  
-Vivio is a tiny rock-and-ice moon with a very weak structure. There is not much to say about Vivio; it's  
-like a rockier Rahio.
+Mede is an icy version of Tylo; it has rock and ice all over its unique surface. Mede  
+has large basins and what looks like riverbeds, and large craters with grooved rims.  
+All the highlands are covered in ice, with the lowlands being made of a dirtier ice   
+with rock impurities.
 
 > Some content shown here is only present in the unreleased V3.0.0 version
 
