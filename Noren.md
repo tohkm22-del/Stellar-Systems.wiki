@@ -1,7 +1,13 @@
-Noren is the Kerbals, north star. Noren is a bright K-type hosting 4 gas giants.
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9d3f6fb3-6da9-446f-9ee4-b69541aebe21" />  
+
+>Made by @RatchetKSP  
+
+---  
+
+Noren is the Kerbals' north star. Noren is a bright K-type star hosting 4 gas giants.
 
 >[!IMPORTANT]  
->Noren has only gas giant planets, so it may be better suited for intestellar missions with more fuel  
+>Noren has only gas giant planets, so it may be better suited for interstellar missions with more fuel  
 
 ---  
 
