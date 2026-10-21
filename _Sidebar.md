@@ -18,4 +18,6 @@
 
 [Orrion](https://github.com/tohkm22-del/Stellar-Systems/wiki/Orrion)
 
+[Noren](https://github.com/tohkm22-del/Stellar-Systems/wiki/Noren)
+
 [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
