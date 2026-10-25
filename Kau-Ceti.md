@@ -19,30 +19,39 @@ stay at Kau Ceti.
 
 ### Teroi  
 *No image provided  
-Gevlo shares many similarities with Kerbin, as it has oxygen, liquid water, and life! Gevlos shores  
-are covered in algae and shrubs, while the deeper in land are covered in trees and snow. Gevlo is  
-in its ice age, around 10-30 million years ago, Gevlo was much more habitible.  
+Teroi, the beautiful ringed planet. Teroi is a gas dwarf, as it is made of gas giant gases, but is  
+ compressed into a ball slightly bigger than Kerbin, although Teroi is on the more extreme side.  
+Teroi also has water ice clouds in its upper atmosphere, giving it a white appearance, although the   
+orange light of Kau Ceti tints it a light orange colour.
 
 #### Bitt  
 *No image provided  
-Peros is a carbon and iron-rich asteroid.  
+Bitt is a forgettable rocky moon of Teroi; the surface is covered in rocks and more rocks. Bitt has   
+an iron-poor surface covered in deep craters and large hills; in addition, Bitt orbits very close to  
+Teroi, possibly increasing the number of hills and valleys due to Bitt being stretched.  
 
 #### Cerdon  
 *No image provided  
-Kunrau is a small icy planet reminiscent of a clouded Duna. The clouds of Kunrau are made of  
-nitrogen and water, with the cloud tops containing large chunks of  ice. Kunraus large auroras  
-are produced by quite a strong magnetic field, around 1.2x stronger than Kerbins.  
+Cerdon is much like Bitt, being covered in rocks and having little to no iron, but what it does have   
+is silver lining the highlands on Cerdon. If you look at Cerdon, you will notice rims of craters being   
+covered in silver and other metals. These areas have crystals, metal sheets, and pieces of shiny metal  
+everywhere; the silver deposits are a great place for mining. 
 
 #### Keren
 *No image provided  
-Kunrau is a small icy planet reminiscent of a clouded Duna. The clouds of Kunrau are made of  
-nitrogen and water, with the cloud tops containing large chunks of  ice. Kunraus large auroras  
-are produced by quite a strong magnetic field, around 1.2x stronger than Kerbins. 
+Keren is another duplicate of Bitt; although it does not orbit Teroi, it orbits at Teroi's L5 point.  
+The surface is rocky with orange craters, likely from sulphur or copper. There is not much that  
+Keren offers, apart from a low-gravity stop for ships passing by. 
 
 ### Lolian
 *No image provided  
-Yura is a tiny, rocky one eyed moon. Yura's surface is made of iron and rock, with no ice. The largest  
-crater, you could say eye, is called "Joc Crater".  
+Lolian is a very interesting planet, having a canyon-covered surface and diamond-covered lowlands.  
+Lolian highlands are rather icy, with small rocks and large slabs of ice; the lowlands are much more  
+rocky, with little to no ice, but there are small diamond crystals lining the surface. The canyons are  
+where most of the interestiness about Lolian is; the canyons are covered in massive diamond crystals  
+going above 3 meters high! These crystals are not pure diamond, though; they are a mix of rock impurities  
+and diamond. The two large craters have massive red crystals that are not made of diamond and are most  
+likely made of something like ruby or emerald; the craters are covered in them.
 
 #### Kaplion
 *No image provided  
