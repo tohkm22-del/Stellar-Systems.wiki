@@ -9,7 +9,7 @@ Kau Ceti is a small K(*V) star, with an interesting system around 10 KLY away fr
 *No image provided  
 Gamma Cen is a truly alien world, with a hot, thick sulphur atmosphere, acid lakes, falling ash,  
 and bushfires everywhere. Yet, in these conditions, Gamma Cen is covered in trees, bushes, insects,  
- animals, and even an alien civilisation in their Stone Age.
+animals, and even an alien civilisation in their Stone Age.
 
 ### Vulon
 *No image provided  
@@ -46,14 +46,10 @@ Keren offers, apart from a low-gravity stop for ships passing by.
 ### Lolian
 *No image provided  
 Lolian is a very interesting planet, having a canyon-covered surface and diamond-covered lowlands.  
-Lolian highlands are rather icy, with small rocks and large slabs of ice; the lowlands are much more  
-rocky, with little to no ice, but there are small diamond crystals lining the surface. The canyons are  
-where most of the interestiness about Lolian is; the canyons are covered in massive diamond crystals  
-going above 3 meters high! These crystals are not pure diamond, though; they are a mix of rock impurities  
-and diamond. The lowlands are shrouded in a thin haze made of sand and ultra-fine diamond dust; this dust  
-is very sharp as it is coming off of the crystals, and it acts similarly to Munar regolith. The two large  
-craters have massive red crystals that are not made of diamond and are most  
-likely made of something like ruby or emerald; the craters are covered in them. 
+Lolian is rather icy, with small rocks and large slabs of ice; the canyons and lowlands are  
+covered in massive diamond crystals going above 3 meters high! These crystals are not pure diamond, though;  
+they are a mix of rock impurities and diamond. The lowlands are shrouded in a thin haze made of sand and  
+ultra-fine diamond dust; this dust is very sharp; it acts similarly to Munar regolith.  
 
 #### Kaplion
 *No image provided  
@@ -62,9 +58,9 @@ that it is close to being an asteroid in size. Kaplion has a rocky, iron-poor su
 
 ### Ross  
 *No image provided  
-Ruub is the magnificent pink planet of Rast. Ruub is gigantic, almost twice the size of Jool! Due  
-to its high mass and radius, it has a large ring system along with 3 large moons. Many Kerbals think  
-of Ruub as a giant ruby or strawberry.   
+Ross is much like Lolian, minus the diamond crystals and haze; the surface is icy and covered in rocks,  
+with crystals lining the shores. Ross has hypersaline lakes in two craters; perhaps these were caused by  
+impacts that melted the ice? If so, they could freeze over again.  
 
 > Some content shown here is only present in the unreleased V3.0.0 version
 
