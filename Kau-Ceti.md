@@ -55,9 +55,8 @@ likely made of something like ruby or emerald; the craters are covered in them.
 
 #### Kaplion
 *No image provided  
-Alkol is a small hydrocarbon planet. Alkol's thick atmosphere is made of methane and ammonia,  
-with trace levels of hydrogen. Alkol's oceans are a funny one, they're made of, um... Alcohol! Lots  
-of bogan Kerbals want to go here, to drink all the KB they want.  
+Kaplion is the 3rd and final Bitt copy. Kaplion has nothing interesting about it, apart from the fact  
+that it is close to being an asteroid in size. Kaplion has a rocky, iron-poor surface.
 
 ### Ross  
 *No image provided  
