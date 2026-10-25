@@ -13,8 +13,9 @@ and bushfires everywhere. Yet, in these conditions, Gamma Cen is covered in tree
 
 ### Vulon
 *No image provided  
-Ven is a purple-gray rocky dwarf planet. Ven has sides covered in purple terrain,  
-with the rest being standard gray rock.
+Vulon is a dark, rocky planet orbiting between two large planets. Vulon has an iron-rich surface  
+covered in craters, mountains, and flats. This planet would be a good place to stop at during your  
+stay at Kau Ceti.
 
 ### Teroi  
 *No image provided  
