@@ -31,6 +31,7 @@ Stellar Systems is the only planet pack currently released that contains a Proje
 · [Xeroon AB](https://github.com/tohkm22-del/Stellar-Systems/wiki/Xeroon-AB)  
 · [Orrion](https://github.com/tohkm22-del/Stellar-Systems/wiki/Orrion)  
 · [Noren](https://github.com/tohkm22-del/Stellar-Systems/wiki/Noren)  
+· [Kau Ceti](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kau-Ceti)  
 · [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
 > Large-scale revamps that include more pages and a more refined page layout are coming soon.  
 
