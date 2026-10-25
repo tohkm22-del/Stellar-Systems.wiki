@@ -50,8 +50,10 @@ Lolian highlands are rather icy, with small rocks and large slabs of ice; the lo
 rocky, with little to no ice, but there are small diamond crystals lining the surface. The canyons are  
 where most of the interestiness about Lolian is; the canyons are covered in massive diamond crystals  
 going above 3 meters high! These crystals are not pure diamond, though; they are a mix of rock impurities  
-and diamond. The two large craters have massive red crystals that are not made of diamond and are most  
-likely made of something like ruby or emerald; the craters are covered in them.
+and diamond. The lowlands are shrouded in a thin haze made of sand and ultra-fine diamond dust; this dust  
+is very sharp as it is coming off of the crystals, and it acts similarly to Munar regolith. The two large  
+craters have massive red crystals that are not made of diamond and are most  
+likely made of something like ruby or emerald; the craters are covered in them. 
 
 #### Kaplion
 *No image provided  
