@@ -1,7 +1,7 @@
 This page aims to inform you about what you can and cannot do with Stellar Systems.  
 
 >[!IMPORTANT]
->Stellar Systems uses the CC BY-NC-ND 4.0 license.  
+>Stellar Systems uses the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en) license.  
 
 ---  
 
