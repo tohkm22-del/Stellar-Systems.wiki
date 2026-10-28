@@ -6,6 +6,9 @@
 
 Rast is an F8V star that is well within its main-sequence stage and is very reminiscent of Kerbol.  
 
+>[!IMPORTANT]  
+>Rast is quite close to Kerbol, but its size makes it better suited for the intermediate interstellar explorer.
+
 ---  
 
 
