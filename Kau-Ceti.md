@@ -1,6 +1,6 @@
 Kau Ceti is a small G4V star, with an interesting system around 10 KLY away from Kerbol.
 
->[!IMPORTANT]  
+>[!NOTE]  
 >When the [Project Hail Mary expansion](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary) is added, Adrian will be put between Vulon and Teroi.
 
 ---  
