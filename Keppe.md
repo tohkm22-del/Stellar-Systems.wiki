@@ -1,4 +1,10 @@
-Keppe is an M(*V) star, similar to other red dwarfs and its one of the nost common, other red dwarfs could host similar planets.
+<img width="800" height="420" alt="image" src="https://github.com/user-attachments/assets/ad001d0f-c397-40f1-b927-d4d8325f162a" />  
+
+>Made by @RatchetKSP  
+
+---
+
+Keppe is an M(*V) star, similar to other red dwarfs, and it's one of the most common; other red dwarfs could host similar planets.
 
 >[!NOTE]  
 >Moving from planet to planet will cost more DeltaV since everything is much closer.
@@ -24,12 +30,12 @@ earthquakes splitting it into small plates.
 ### Braaum  
 *No image provided  
 Braaum, the frozen super Kerbin. Braaum's surface is made up of a thin layer of crunchy ice and  
-snow; small bits of rock are spread throughout. Braaum has frequent snwo storms putting a fresh  
-layer of snow to get blown away in Braaum's fast winds.
+snow; small bits of rock are spread throughout. Braaum has frequent snowstorms, putting a fresh  
+layer of snow that gets blown away in Braaum's fast winds.
 
 #### Kroo  
 *No image provided  
-Kroo is like Kelte. Boring and has no rock and iron. 
+Kroo is like Kelte. Boring and has no rock or iron. 
 
 ### Hoeth
 *No image provided  
