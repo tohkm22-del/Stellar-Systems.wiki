@@ -44,11 +44,13 @@ outer system of any dwarf planets or asteroid belts.
 
 #### Eceal  
 *No image provided  
-Eceal is a geyser covered ice moon 
+Eceal is an ice moon with a geyser-covered south pole. Eceal has a small subsurface ocean that is released  
+from its numerous geysers. The surface of Eceal is just ice and some snow, nothing much. Eceal's poles  
+are a great place to view its geysers and Eilus. 
 
 #### Kroem
 *No image provided  
-Kerbos is a elongated ice asteroid within the rings of Ruub.  
+Kroem is like a metal-rich mini-Kelt. Kroem has lots of metal within its crust and regolith.
 
 > Some content shown here is only present in the unreleased V3.0.0 version
 
