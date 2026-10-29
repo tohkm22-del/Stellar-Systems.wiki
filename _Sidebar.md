@@ -22,4 +22,6 @@
 
 [Kau Ceti](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kau-Ceti)  
 
+[Keppe](https://github.com/tohkm22-del/Stellar-Systems/wiki/Keppe)
+
 [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
