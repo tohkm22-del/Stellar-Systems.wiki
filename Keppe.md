@@ -52,6 +52,12 @@ are a great place to view its geysers and Eilus.
 *No image provided  
 Kroem is like a metal-rich mini-Kelt. Kroem has lots of metal within its crust and regolith.
 
+#### Seda
+*No image provided  
+Seda is yet another Kelte-like world, although it orbits at Eilus’ L5 point. Seda's surface  
+has less iron and rock and has more ice in its crust. Seda is also adorned by a thin ring  
+system far out from itself. 
+
 > Some content shown here is only present in the unreleased V3.0.0 version
 
 ---  
