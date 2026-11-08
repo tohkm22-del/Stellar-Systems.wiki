@@ -17,7 +17,7 @@ For information regarding installation and compatibility, use the page linked be
 · [Installation](https://github.com/tohkm22-del/Stellar-Systems/wiki/Installation)  
 · [Compatibility](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 
->CKAN is not supported.  
+>CKAN is NOT supported.  
 >Compatibility page coming soon.  
 
 ---  
@@ -34,15 +34,14 @@ Stellar Systems is the only planet pack currently released that contains a Proje
 · [Kau Ceti](https://github.com/tohkm22-del/Stellar-Systems/wiki/Kau-Ceti)  
 · [Keppe](https://github.com/tohkm22-del/Stellar-Systems/wiki/Keppe)  
 · [Project Hail Mary](https://github.com/tohkm22-del/Stellar-Systems/wiki/Project-Hail-Mary)  
-> Large-scale revamps that include more pages and a more refined page layout are coming soon.  
 
 ---
 
 ## Texture and License information
 How I create assets and celestial bodies for Stellar Systems. Here is information about the steps I go through with each texture.  
-· [Texture Workflow](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
+· [Workflow](https://github.com/tohkm22-del/Stellar-Systems/wiki/Home)  
 · [License and Development](https://github.com/tohkm22-del/Stellar-Systems/wiki/License-and-Development)   
->Texture Workflow pages are coming soon.  
+>Workflow page are coming soon.  
 
 ---  
 
