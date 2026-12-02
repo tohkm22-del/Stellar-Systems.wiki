@@ -7,10 +7,10 @@ This page aims to inform you about what you can and cannot do with Stellar Syste
 
 ## Use cases  
 
-| Asset | Use case |
+| Asset | License |
 |-|-|
-| Planetary textures | Needs permission |
-| EVE textures | Needs permission |
+| Planetary textures | CC BY-NC-ND 4.0 |
+| EVE textures | CC BY-NC-ND 4.0 |
 | Third party assets | Follows original authors license |  
 
 <details>
